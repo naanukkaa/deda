@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="//cdn.web-fonts.ge/fonts/alk-life/css/alk-life.min.css">
+<title>დედას 💗</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="heartsContainer"></div>
+<audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+<!-- SCENE 1 -->
+<div class="scene active" id="scene1">
+    <div class="centerText">
+        <h1 class="glow typewriter">საუკეთესო დედას მსოფლიოში 💗</h1>
+        <p class="subtitle">ეს პატარა სიურპრიზი მხოლოდ შენთვისაა...</p>
+        <button onclick="startScene()">დავიწყოთ</button>
+    </div>
+</div>
+
+<!-- SCENE 2 -->
+<div class="scene" id="scene2">
+    <div class="text">
+        <h2 class="glow">პირველივე დღიდან</h2>
+        <p>იმ წამიდან, როცა პირველად ჩამიკარი გულში, შენი სითბო, უძილო ღამეები და უსაზღვრო სიყვარული მიცავს.</p>
+        <button onclick="nextScene()">შემდეგი</button>
+    </div>
+    <div class="image">
+        <img src="images/childhood.jpg" class="floating">
+    </div>
+</div>
+
+<!-- SCENE 3 -->
+<div class="scene" id="scene3">
+    <div class="text">
+        <h2 class="glow">დღემდე</h2>
+        <p>შენ რჩები ჩემს ყველაზე დიდ საყრდენად, საუკეთესო მეგობრად და ცხოვრების მთავარ მეგზურად.</p>
+        <button onclick="nextScene()">სიურპრიზის გახსნა</button>
+    </div>
+    <div class="image">
+        <img src="images/now.jpg" class="floating">
+    </div>
+</div>
+
+<!-- SCENE 4 GIFT -->
+<div class="scene centerScene" id="scene4">
+    <div id="giftWrapper" onclick="openGift()">
+        <div class="lid"></div>
+        <div class="box"></div>
+        <div class="bow"></div> <!-- Bow goes here -->
+    </div>
+</div>
+
+<!-- LETTER SCENE -->
+<div class="scene centerScene" id="scene5">
+    <div id="letterWrapper">
+        <div id="scrollPaper">
+            <div id="letterContent">
+                <h2>დედა 💗</h2>
+                <p>
+                    ჩემო ყველაზე ძვირფასო და საყვარელო დედა,<br><br>
+                    როგორც ამ პატარა სიურპრიზში ნახე, ჩემი სიცოცხლის პირველივე დღიდან დღემდე, შენ ხარ ჩემი ყველაზე დიდი საყრდენი და მთავარი იმედი ცხოვრებაში. შენი უპირობო სიყვარული, უსაზღვრო მოთმინება და მზრუნველობა დამეხმარა, რომ გავმხდარიყავი ის, ვინც დღეს ვარ.<br><br>
+                    მინდა უდიდესი მადლობა გითხრა იმისთვის, რომ ყოველთვის ჩემს გვერდით ხარ — მაშინაც, როცა მიხარია და მაშინაც, როცა შენი ნუგეში ყველაზე მეტად მჭირდება. მადლობა შენი თბილი ღიმილისთვის და იმ დაუღალავი შრომისთვის, რომელსაც ჩემს გასაბედნიერებლად დებ.<br><br>
+                    მიყვარხარ სიტყვებზე მეტად და მინდა, რომ ყოველთვის ასეთი ბედნიერი, ჯანმრთელი და სიცოცხლით სავსე მყავდე. შენ მართლაც საუკეთესო დედა ხარ მთელ მსოფლიოში!<br><br>
+                    უსაზღვრო სიყვარულით, შენი ტექნოლოგიების "დედა" 💗
+                </p>
+            </div>
+        </div>
+        <div id="bow" onclick="releaseBow()"></div>
+    </div>
+    <div id="confettiContainer"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
